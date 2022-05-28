@@ -5,9 +5,9 @@ Para isso, em primeiro lugar foi feita a modelagem lógica do banco de dados do 
 <img src="./images/modelagem-logica.png" width="600">
 
 
-## Implementação
+# Implementação
 
-# Knex
+ Knex
 
 Para a interação com o banco de dados, optou-se por utilizar o Knex como query builder, de forma a tornar o código menos dependente de um banco de dados específico e a facilitar as consultas e alterações no esquema do banco de dados.
 
