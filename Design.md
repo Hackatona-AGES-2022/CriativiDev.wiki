@@ -5,7 +5,7 @@ Para o design da aplicação, optou-se pela criação de wireframes na ferrament
 <img src='./images/logo_mockflow.png' alt="Logo MockFlow">
 <br>
 
-## Exemplos
+## Exemplos WireFrames
 
 Abaixo seguem alguns exemplos.
 
@@ -19,3 +19,12 @@ Abaixo seguem alguns exemplos.
 ### Página de Log In
 
 <img src='./images/wireframe_Login.png' alt="Wireframe página Log In">
+
+<br>
+<br>
+
+## Tipografia e cores
+
+* Fonte principal = Poppins;
+* Cor principal   = #ff6666;
+* Cor secundária  = #ffffff;
