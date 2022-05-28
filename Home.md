@@ -19,4 +19,11 @@ A equipe propõe o desenvolvimento de uma aplicação web chamada DoaTech, onde 
 
 Além disso, visando o engajamento efetivo das pessoas doadoras, a aplicação tem o objetivo de incentivar a realização de doações por meio de um sistema de pontuação, onde os doadores recebem pontos de acordo com cada doação feita e podem trocar estes pontos por recompensas como cupons de desconto, em uma ação colaborativa com empresas privadas. O grupo entende que este incentivo aumentaria o interesse dos usuários na aplicação e ampliaria o impacto social desta atividade.
 
+## Equipe
+- Fernanda Mello(capitã).
+- Lucas Ramos.
+- Eduardo Garcia.
+- Augusto Baldino.
+- Arthur Henz.
+- Roselaine Moreira.
 
