@@ -1,0 +1,2 @@
+Desenvolvido pelo time criativiDev, equipe salmão da Hackatona da PUCRS de 2022.
+Integrantes: Augusto Baldino, Arthur Henrique Henz, Eduardo Garcia,Fernanda Ferreira de Mello, Lucas Tashan e Roselaine Moreira.
