@@ -10,6 +10,8 @@
 * **Repository**: Todos os arquivos aqui fazem as chamadas ao banco de dados através das **models** passando os parâmetros adequados para as funções desejadas.
 * **Models**: Nesta pasta estão todas as representações das tabelas do nosso banco de dados, mas de uma forma com que possamos trabalhar facilmente no código: classes. Os dados são recuperados do banco e convertidos para as classes criadas.
 
+Documentação da API da aplicação: https://documenter.getpostman.com/view/12268975/Uz5CLHcb
+
 
 
 ### **Frontend**
